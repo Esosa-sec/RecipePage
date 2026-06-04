@@ -1,0 +1,178 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-size: 1rem;
+  background-color: hsl(0, 0%, 100%);
+  color: hsl(30, 10%, 34%);
+  line-height: 1.5;
+}
+
+.recipe-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.recipe {
+    width: 100%;
+    background-color: hsl(0, 0%, 100%);
+    max-width: 40rem;
+    margin: 2rem auto;
+    overflow: hidden;
+}
+
+.recipe-info {
+    padding: 2.5rem 2rem;
+}
+
+h1 {
+    font-family: 'Young Serif', serif;
+    font-size: 2.5rem;
+    color: hsl(24, 5%, 18%);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+p {
+    margin-bottom: 2rem;
+}
+
+.prep { 
+    background-color: hsl(330, 100%, 98%);
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    margin-bottom: 2rem;
+}
+.prep h3 {
+    font-size: 1.25rem;
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 0.5rem;
+}
+.prep ul {
+    padding-left: 1.5rem;
+}
+.prep li {
+    margin-bottom: 0.5rem;
+    color: hsl(30, 10%, 34%)
+}
+.prep li:last-child {
+    margin-bottom: 0;
+}
+.prep li::marker {
+    color: hsl(332, 51%, 32%);
+}
+.ingredients {
+    margin-bottom: 2rem;
+}
+.ingredients h2 {
+    font-family: "Young Serif", Georgia, serif;
+    font-size: 1.75rem;
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 1.25rem;
+}
+.ingredients ul {
+    padding-left: 1.5rem;
+}
+.ingredients li {
+    margin-bottom: 0.5rem;
+    color: hsl(30, 10%, 34%);
+    padding-left: 0.5rem;
+}
+.ingredients li::marker {
+    color: hsl(14, 45%, 36%);
+}
+.instructions {
+    margin-bottom: 2rem;
+}
+.instructions h2 {
+    font-family: "Young Serif", Georgia, serif;
+    font-size: 1.75rem;
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 1.25rem;
+    margin-top: 1.25rem;
+}
+.instructions ol {
+    padding-left: 1.5rem;
+}
+.instructions li {
+    margin-bottom: 1rem;
+    color: hsl(30, 10%, 34%);
+    padding-left: 0.5rem;
+}
+.instructions li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+hr {
+    border: none;
+    border-top: 1px solid hsl(30, 18%, 87%);
+    margin: 2rem 0;
+}
+.nutrition h2 {
+    font-family: "Young Serif", Georgia, serif;
+    font-size: 1.75rem;
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 1rem;
+}
+.nutrition p {
+    color: hsl(30, 10%, 34%);
+    margin-bottom: 1.5rem;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+td { 
+    padding: 0.75rem 1.5rem;
+    border-bottom: 0.1rem solid hsl(30, 18%, 87%);
+    color: hsl(30, 10%, 34%);
+}
+td:last-child {
+    font-weight: 700;
+    color: hsl(14, 45%, 36%);
+}
+tr:last-child td {
+    border-bottom: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px) {
+    body {
+        background-color: hsl(30, 54%, 90%);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        padding: 6rem 0;
+    }
+    .recipe {
+        max-width: 46rem;
+        background-color: hsl(0, 0%, 100%);
+        padding: 2.5rem;
+        border-radius: 1.5rem;
+    }
+    .recipe-image {
+        border-radius: 0.75rem;
+        margin-bottom: 2.5rem;
+    }
+    .recipe-info {
+        padding: 0;
+    }
+}
